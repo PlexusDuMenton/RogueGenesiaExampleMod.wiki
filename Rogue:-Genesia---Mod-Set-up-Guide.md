@@ -51,7 +51,7 @@ Then you simply click OK
 Make sure you have the dependencies in your solution explorer
 ![image](https://user-images.githubusercontent.com/10566365/231637702-f7135678-2996-4c2e-a0a4-14fb137a9ce5.png)
 
-
+### Mod Creation
 
 Next step is to create your mod Class
 Rename the default class created by Visual studio
@@ -73,5 +73,11 @@ This is called when all Content from the game is register, this is the step wher
 
 `public override void OnModUnloaded()`
 This is called when the mod is unloaded, make sure all your event hooking or reference to your mods are cleaned up to avoid memory leak
+
+![image](https://user-images.githubusercontent.com/10566365/231639877-a7175428-88ec-4889-b1f4-1827b1da8362.png)
+
+
+### ModUploading
+
 
 
