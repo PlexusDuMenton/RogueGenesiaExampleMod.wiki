@@ -19,10 +19,9 @@ Then you make sure you are only viewing C# templates and select Class library
 Set your project Name and location
 ![devenv_EVnN9n8x1J](https://user-images.githubusercontent.com/10566365/231633522-8d68ed09-baa5-4229-9321-dda58d3186a9.png)
 
-Set your project FrameWork
+Set your project FrameWork to .Net Standard 2.0
 
-![devenv_U2FCG7mg76](https://user-images.githubusercontent.com/10566365/231633575-9a38b76a-76ea-4d85-8862-d56c3259f5ff.png)
-
+![image](https://user-images.githubusercontent.com/10566365/231643392-fb1864da-a58e-497b-bf50-8384a378633f.png)
 ***
 
 # Creating Your mod
@@ -33,10 +32,12 @@ For that, go to your solution explorer, Right click on "Dependencies" and select
 ![image](https://user-images.githubusercontent.com/10566365/231635979-6a06fa1c-15ea-4636-a680-5cffc016c8fa.png)
 
 It'll open a small windows, where you can select "Browse"
+
 ![image](https://user-images.githubusercontent.com/10566365/231636115-4e253ba6-dbac-4432-bf79-c43be0eb313b.png)
 
 At this step you want to go to the game installation folder (likely C`:\Program Files (x86)\Steam\steamapps\common\Rogue Genesia\`
 then goes to `Modded\Rogue Genesia_Data\Managed`to see the dll you need to reference
+
 ![image](https://user-images.githubusercontent.com/10566365/231637101-7fbb2d05-4d56-43a4-9bb3-cc75f000629c.png)
 
 There You'll need to reference:
@@ -47,17 +48,21 @@ UnityEngine.CoreModule.dll
 _You may need to add more dependency depending on the modding you want to do._
 
 Then you simply click OK
+
 ![image](https://user-images.githubusercontent.com/10566365/231637495-b9c5c535-ea36-4522-852d-202c6475e47d.png)
 Make sure you have the dependencies in your solution explorer
+
 ![image](https://user-images.githubusercontent.com/10566365/231637702-f7135678-2996-4c2e-a0a4-14fb137a9ce5.png)
 
 ### Mod Creation
 
 Next step is to create your mod Class
 Rename the default class created by Visual studio
+
 ![image](https://user-images.githubusercontent.com/10566365/231635709-78c38a01-e01f-41cf-9116-065d3b607df4.png)
 
 make it inherit `RogueGenesiaMod` (you'll need to add `using ModGenesia;` as the class is from the ModGenesia namespace)
+
 ![image](https://user-images.githubusercontent.com/10566365/231638798-c7fdc6b6-3ffe-40e5-9af9-41d5e3148a5a.png)
 
 This is the base of your mod, you can add a few function that are called at different moment of the mod loading
@@ -83,6 +88,7 @@ Next Step is to create the mods file that will be uploaded to Steam.
 
 For that go to your game mods folder (game installation folder > `Modded\Mods` ,create the `Mods` folder if it doesn't exist))
 And create a new folder with the name of your mods
+
 ![image](https://user-images.githubusercontent.com/10566365/231640383-011f3996-cb0d-4ace-ac7e-f13d7b8ab4a2.png)
 
 Inside, you'll create a new text file you'll name `ModCreationExample.rgmod` (make sure the extension is .rgmod otherwise the mod won't be loaded by the game) that will serve as a manifest for your mod.
@@ -129,11 +135,29 @@ _Having the WorkshopID filled, will tell the game the mod already exist on the w
 This is optional but you can also add `ModIcon.png` and `ModPreview.png` images that will be display in game when selecting your mod.
 
 At this point you can launch the game and check in the Mod List if you can see your own mod
+
 ![image](https://user-images.githubusercontent.com/10566365/231641851-84618469-833e-4f22-b287-aa77b2269e3e.png)
 
 
 ***
 
 # Building and uploading your mod
+
+### Building your mod in Visual Studio
+To build your mods (create a .dll), you have to RightClick on your solution and click on build
+
+![image](https://user-images.githubusercontent.com/10566365/231643174-084dae02-ed9e-4f30-a0d5-7a5dcfa2e376.png)
+
+Then you'll see a message like this at the bottom telling you the build was sucessful (or why it wasn't)
+
+![image](https://user-images.githubusercontent.com/10566365/231643568-289cdb77-bd43-481c-86a0-a90aef0d21ad.png)
+
+Now you have to go to your dll location ( `Q:\RogueGenesiaMods\ModCreationExample\ModCreationExample\bin\Debug\netstandard2.0\` in my example)
+
+You will find a lot of files, you can delete most of them, only keep the dll made during the build 
+
+![image](https://user-images.githubusercontent.com/10566365/231643755-8f2026f6-080e-402d-8650-85ae44fa0032.png)
+![image](https://user-images.githubusercontent.com/10566365/231649832-2cb1f1d7-0bb6-4671-8b8c-f1f24a91b673.png)
+
 
 
