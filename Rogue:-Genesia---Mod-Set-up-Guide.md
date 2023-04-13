@@ -48,11 +48,30 @@ _You may need to add more dependency depending on the modding you want to do._
 
 Then you simply click OK
 ![image](https://user-images.githubusercontent.com/10566365/231637495-b9c5c535-ea36-4522-852d-202c6475e47d.png)
+Make sure you have the dependencies in your solution explorer
+![image](https://user-images.githubusercontent.com/10566365/231637702-f7135678-2996-4c2e-a0a4-14fb137a9ce5.png)
 
 
 
-First step is to create your mod Class
+Next step is to create your mod Class
 Rename the default class created by Visual studio
 ![image](https://user-images.githubusercontent.com/10566365/231635709-78c38a01-e01f-41cf-9116-065d3b607df4.png)
+
+make it inherit `RogueGenesiaMod` (you'll need to add `using ModGenesia;` as the class is from the ModGenesia namespace)
+![image](https://user-images.githubusercontent.com/10566365/231638798-c7fdc6b6-3ffe-40e5-9af9-41d5e3148a5a.png)
+
+This is the base of your mod, you can add a few function that are called at different moment of the mod loading
+
+`public override void OnModLoaded(ModData modData)`
+This is the first function called, this is when the game has loaded the mod into memory, it also send `ModData` class which contain a few information about your mods (like the dependencies, or the file location in the user disk)
+
+`public override void OnRegisterModdedContent()`
+This is when you'll usualy add new content into the game using ModGenesia API, this Step is called after all `OnModLoaded` got called.
+
+`public override void OnAllContentLoaded()`
+This is called when all Content from the game is register, this is the step where modders can freely interact with vanilla or others modded content with having risk of other mods content not being loaded
+
+`public override void OnModUnloaded()`
+This is called when the mod is unloaded, make sure all your event hooking or reference to your mods are cleaned up to avoid memory leak
 
 
