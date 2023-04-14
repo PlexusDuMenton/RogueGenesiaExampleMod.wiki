@@ -1,1 +1,6 @@
-[Create your First Mod Guide](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-your-first-mod)
+## [Create your First Mod Guide](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-your-first-mod)
+1. [Project Setup in Visual Studio](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Project-Setup-in-Visual-Studio)
+2. [Adding Depency to use Game's functions](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Adding-Depency-to-use-Game's-functions)
+3. [Mod Creation](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Mod-Creation)
+4. [Building your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Building-your-mod)
+5. [Publishing your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Publishing-your-mod)
