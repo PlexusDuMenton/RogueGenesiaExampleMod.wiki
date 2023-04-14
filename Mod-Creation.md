@@ -36,7 +36,7 @@ Inside, you'll create a new text file you'll name `ModCreationExample.rgmod` (ma
 
 inside you will copy/paste this :
 
-`
+```json
 {
    "DisplayedName":[
       {
@@ -65,7 +65,7 @@ inside you will copy/paste this :
       "THIS_IS_ANOTHER_EXAMPLE_TAG"
    ],
 }
-`
+```
 
 Make sure you correctly fill the mod `DisplayedName`, `DisplayedDescription`, `Name` and `Author`.
 At this points `WorkshopID` should be empty.
