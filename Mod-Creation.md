@@ -10,13 +10,13 @@ make it inherit `RogueGenesiaMod` (you'll need to add `using ModGenesia;` as the
 This is the base of your mod, you can add a few function that are called at different moment of the mod loading
 
 `public override void OnModLoaded(ModData modData)`
-This is the first function called, this is when the game has loaded the mod into memory, it also send `ModData` class which contain a few information about your mods (like the dependencies, or the file location in the user disk)
+This method is called first, when the game has loaded the mod. The ModData object passed to it contains your mod metadata like its dependencies or file location on the disk. Use it to create the initial state of the mod, e.g. to initialize instance properties. (also suggestion to rename to ModMetadata because it's not data of the mod, it's data about the mod)
 
 `public override void OnRegisterModdedContent()`
-This is when you'll usualy add new content into the game using ModGenesia API, this Step is called after all `OnModLoaded` got called.
+This method is called after `OnModLoaded` has finished and returned. Use it to add new content to the game with ModGenesia API.
 
 `public override void OnAllContentLoaded()`
-This is called when all Content from the game is register, this is the step where modders can freely interact with vanilla or others modded content with having risk of other mods content not being loaded
+This method is called after all the content from the game (both vanilla and modded) has been registered. Use it to freely interact with any content, e.g. to create mods based on other mods' changes.
 
 `public override void OnModUnloaded()`
 This is called when the mod is unloaded, make sure all your event hooking or reference to your mods are cleaned up to avoid memory leak
@@ -28,8 +28,7 @@ This is called when the mod is unloaded, make sure all your event hooking or ref
 
 Next Step is to create the mods file that will be uploaded to Steam.
 
-For that go to your game mods folder (game installation folder > `Modded\Mods` ,create the `Mods` folder if it doesn't exist))
-And create a new folder with the name of your mods
+For that go to your game mods folder (game installation folder > Modded\Mods), create the Mods folder if it doesn't exist. Create a new folder named after your mod.
 
 ![image](https://user-images.githubusercontent.com/10566365/231640383-011f3996-cb0d-4ace-ac7e-f13d7b8ab4a2.png)
 
