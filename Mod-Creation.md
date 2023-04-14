@@ -69,6 +69,7 @@ inside you will copy/paste this :
 
 Make sure you correctly fill the mod `DisplayedName`, `DisplayedDescription`, `Name` and `Author`.
 At this points `WorkshopID` should be empty.
+
 _Game use this to know the state of the mod regarding Steam WorkShop_
 _an empty WorkshopID mean the mod only exist in local and will offer you the option to upload the mod to steam as the author_
 _Having the WorkshopID filled, will tell the game the mod already exist on the workshop, and the game will check if you are the creator to give you the uploading right._
