@@ -1,1 +1,1 @@
-Test
+[Create your First Mod Guide](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-your-first-mod)
