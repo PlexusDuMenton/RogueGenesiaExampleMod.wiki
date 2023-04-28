@@ -1,4 +1,8 @@
+# New in Update 0.8.3.1
+You can now simply click on the "ModList Create Source" _(ModList_CreateSource in 0.8.3.1 due to missing translation)_ button to automatically create the Visual Studio project with the correct references and a very basic template
 
+
+# Manual Set-up :
 Open Visual Studio, and create a new project
 ![devenv_iEi5b9dHgx](https://user-images.githubusercontent.com/10566365/231630107-edf384d8-ffd8-4608-be9a-10af69d9e7dc.png)
 
