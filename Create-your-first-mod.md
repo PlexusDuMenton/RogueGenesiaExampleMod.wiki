@@ -9,8 +9,15 @@ it is free and is [available here](https://visualstudio.microsoft.com/vs/communi
 ### .NET standard 2.0
 Modding required to use **.NET Standard 2.0.**
 
-# Mod Creation Steps
 
+# New in Update 0.8.3.1
+You can now simply click on the "ModList Create Source" _(ModList_CreateSource in 0.8.3.1 due to missing translation)_ button to automatically create the Visual Studio project with the correct references and a very basic template
+
+This allow to skip step 1-2-3 of the mod creation guide.
+
+Steps 4 and 5 are still useful resource
+
+# Mod Creation Steps
 
 * First, you need to create a Visual Studio: [Project Setup in Visual Studio](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Project-Setup-in-Visual-Studio)
 
