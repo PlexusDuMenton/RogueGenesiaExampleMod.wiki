@@ -6,8 +6,8 @@ This guide will help your create and setup your very first mod for Rogue: Genesi
 Guides will be based on using **Visual Studio 2022** Community edition.
 it is free and is [available here](https://visualstudio.microsoft.com/vs/community/)
 
-### .NET standard 2.0
-Modding required to use **.NET Standard 2.0.**
+### .NET standard 2.1
+Modding required to use **.NET Standard 2.1.**
 
 
 # New in Update 0.8.3.1
