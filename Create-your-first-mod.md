@@ -22,6 +22,8 @@ Modding required to use **.NET Standard 2.1.**
 ![Rogue_Genesia_IFCc6DNDFH](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/74cc00ea-42d6-478d-9c39-23e2c891e9bf)
 
 * Now you can click on "Create Mod Source" It'll automatically create a new Visual Studio project for creating mod
+![Rogue_Genesia_ozdAzKHyI0](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/6489c79a-0de8-4160-b84d-916211cecbd6)
+
 
 * Then you can learn how to create a mod: [Mod Creation](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Mod-Creation)
 
