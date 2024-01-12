@@ -10,14 +10,26 @@ it is free and is [available here](https://visualstudio.microsoft.com/vs/communi
 Modding required to use **.NET Standard 2.1.**
 
 
-# New in Update 0.8.3.1
-You can now simply click on the "ModList Create Source" _(ModList_CreateSource in 0.8.3.1 due to missing translation)_ button to automatically create the Visual Studio project with the correct references and a very basic template
+# Create you first mod
+* Open your ModList
+![Rogue_Genesia_mCQwJJoRjs](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/c70706cb-c302-40f8-a809-37c67612268d)
 
-This allow to skip step 1-2-3 of the mod creation guide.
+* Click the "+" at the top of the list, it'll open the mod creation tool
+![Rogue_Genesia_RtBhmUcNGu](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/e7db94d1-afe5-4362-8d1d-cecaf2f0b573)
 
-Steps 4 and 5 are still useful resource
+* Then you can fill-up your mod manifest information
+![Rogue_Genesia_xXiyzlhaJW](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/dd33c0cd-8aa1-43ac-978b-12ec04687fd8)
+![Rogue_Genesia_IFCc6DNDFH](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/74cc00ea-42d6-478d-9c39-23e2c891e9bf)
 
-# Mod Creation Steps
+* Now you can click on "Create Mod Source" It'll automatically create a new Visual Studio project for creating mod
+
+* Then you can learn how to create a mod: [Mod Creation](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Mod-Creation)
+
+* Once your mod is ready, you'll need to build the .dll to be by the game: [Building your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Building-your-mod)
+
+* Finaly you can learn how to publish your mod to Steam Workshop: [Publishing your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Publishing-your-mod)
+
+# Old Method
 
 * First, you need to create a Visual Studio: [Project Setup in Visual Studio](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Project-Setup-in-Visual-Studio)
 
@@ -27,4 +39,4 @@ Steps 4 and 5 are still useful resource
 
 * Once your mod is ready, you'll need to build the .dll to be by the game: [Building your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Building-your-mod)
 
-* Finaly you can lear how to publish your mod to Steam Workshop: [Publishing your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Publishing-your-mod)
+* Finaly you can learn how to publish your mod to Steam Workshop: [Publishing your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Publishing-your-mod)
