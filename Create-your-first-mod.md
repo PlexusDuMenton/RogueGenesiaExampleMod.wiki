@@ -24,9 +24,6 @@ Modding required to use **.NET Standard 2.1.**
 * Now you can click on "Create Mod Source" It'll automatically create a new Visual Studio project for creating mod
 ![Rogue_Genesia_ozdAzKHyI0](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/6489c79a-0de8-4160-b84d-916211cecbd6)
 
-
-* Then you can learn how to create a mod: [Mod Creation](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Mod-Creation)
-
 * Once your mod is ready, you'll need to build the .dll to be by the game: [Building your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Building-your-mod)
 
 * Finaly you can learn how to publish your mod to Steam Workshop: [Publishing your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Publishing-your-mod)
