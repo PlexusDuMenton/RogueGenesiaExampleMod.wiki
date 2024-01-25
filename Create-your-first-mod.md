@@ -24,6 +24,10 @@ Modding required to use **.NET Standard 2.1.**
 * Now you can click on "Create Mod Source" It'll automatically create a new Visual Studio project for creating mod
 ![Rogue_Genesia_ozdAzKHyI0](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/assets/10566365/6489c79a-0de8-4160-b84d-916211cecbd6)
 
+* Create new content in your mod
+
+You can follow the [Card Creation Guide](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-a-modded-card) as a first step
+
 * Once your mod is ready, You can click the "Build" button, and it'll automatically build your mod dll and put it in your mod folders
 (Warning, the game may still have your previous .dll loaded, if that the case, make sure you restart the game)
 
