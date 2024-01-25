@@ -79,6 +79,37 @@ The second line will use the Modding API to tell the game to register your card,
 Now you can go build your mods, and check in game that you card effectively exist
 
 
+# Adding stats
+To make your card modify the stats of your character, you have to edit the "stats" section of your card json
+
+Here is an example:
+```Json
+"Stats": [
+		{
+			"Stats": "Damage",
+			"Value": 10,
+			"ModifierType": "Additional"
+		},
+		{
+			"Stats": "MaxHealth",
+			"Value": 0.25,
+			"ModifierType": "Compound"
+		},
+		{
+			"Stats": "AttackCoolDown",
+			"Value": .75,
+			"ModifierType": "Compound"
+		},
+		{
+			"Stats": "AttackDelay",
+			"Value": .75,
+			"ModifierType": "Compound"
+		},
+	],
+```
+
+
+
 
 ## Card Json Explanation
 We will go through each of these line:
@@ -150,7 +181,80 @@ A drop weight of 1 is considered common, and a drop weight of 0.01 is conseidred
 ### Stats
 This is where you tell the game what stats your card is modifying
 
-This will be properly explained in the Stats section later on.
+List of ModifierType:
+* Additional - Modify the "Base" value of a stats, multiple level stack linearly (+1 > +2 > +3 > +4)
+* Multiplier - Modify the "Multiplier" value of a stats, multiple level stack linearly (x2.0 > x3.0 > x4.0 > x5.0)
+Prefer using "Compound" for value lower than 1, as it can caused negative value and lead to bugs otherwise.
+* Compound - Modify the "Multiplier" value of a stats, multiple level stack multiplicatively (x2.0 > x4.0 > x8.0 > x16.0 or x0.5> x0.25 > x0.125) 
+
+
+List of Stats:
+* MaxHealth
+* HealthRegen
+* Defence
+* DamageMitigation
+* XPMultiplier
+* PickUpDistance
+* AdditionalProjectile
+* ProjectilePiercing
+* ProjectileLifeTime
+* ProjectileSpeed
+* ProjectileSize
+* AreaSize
+* KnockBack
+* MoveSpeed
+* AttackCoolDown
+* AttackDelay
+* Power
+* CriticalChance
+* CriticalDamage
+* DashSpeed
+* DashDuration
+* DashDelay
+* DashCoolDown
+* DashCharge
+* DashChargePerCoolDown
+* GoldMultiplier        - Warning: The name is gonna be changed to "Gold" for 0.10
+* SoulCoinMultiplier    - Warning: The name is gonna be changed to "SoulCoin" for 0.10
+* MasteryGainMultiplier - Warning: The name is gonna be changed to "MasteryGain" for 0.10
+* DefencePiercing
+* DefenceShredding
+* Corruption
+* Purification
+* SurvivorsTimerScale
+* BonusAmmo
+* AmmoCost
+* ReloadSpeed
+* Faith
+* AnachronisticDuration
+* CardDropChance_Tainted
+* CardDropChance_Normal
+* CardDropChance_Uncommon
+* CardDropChance_Rare
+* CardDropChance_Epic
+* CardDropChance_Heroic
+* CardDropChance_Ascended
+* CardDropChance_Synergy
+* CardDropChance_Evolution
+* CardDropChance_Moon
+* CardDropChance_Sun
+* CardDropChance_Fire
+* CardDropChance_Wind
+* CardDropChance_Hunt
+* CardDropChance_Wild
+* CardDropChance_Void
+* CardDropChance_Dark
+* CardDropChance_Metal
+* TalentChargeRate
+* TalentChargeCost
+* TalentChargeMaxCharge
+* EnemyCount
+* StageObjectiveRequirement
+
+_this should also support modded stats names_
+
+
+
 
 ### NameOverride & DescriptionOverride
 This is the place where you put your card Name and description
