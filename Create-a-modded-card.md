@@ -92,23 +92,52 @@ Here is an example:
 		},
 		{
 			"Stats": "MaxHealth",
-			"Value": 0.25,
-			"ModifierType": "Compound"
+			"Value": 1.1,
+			"ModifierType": "Multiplier"
 		},
 		{
 			"Stats": "AttackCoolDown",
-			"Value": .75,
+			"Value": 0.75,
 			"ModifierType": "Compound"
 		},
 		{
 			"Stats": "AttackDelay",
-			"Value": .75,
+			"Value": 0.75,
 			"ModifierType": "Compound"
 		},
 	],
 ```
+"Stats" is the internal name of a stats
+"ModifierType" is how the stats modifier will apply
+you can check the list of statsname and modifiers type [here](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-a-modded-card#stats)
+"Value" is the value of your modifiers
 
+```Json
+{
+    "Stats": "Damage",
+    "Value": 10,
+    "ModifierType": "Additional"
+},
+```
+Will increase the Base Damage of the player by 10 for each level of the card
 
+```Json
+{
+    "Stats": "MaxHealth",
+    "Value": 1.1,
+    "ModifierType": "Multiplier"
+},
+```
+Will Increase the Max Health of the player by 10% (additive) per level of the card
+
+```Json
+{
+    "Stats": "AttackCoolDown",
+    "Value": 0.75,
+    "ModifierType": "Compound"
+},
+```
+Will decrease the delay between attacks combo by 25% (or an increase of 33% to the player attack speed)
 
 
 ## Card Json Explanation
