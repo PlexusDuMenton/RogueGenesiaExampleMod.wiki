@@ -72,6 +72,12 @@ SoulCardCreationData soulCardCreationData = GetSoulCardCreationData("Card\\MyCar
 CardAPI.AddCustomStatCard("Stat_MyFirstCard", soulCardCreationData, true);
 ```
 
+The first line will create a SoulCardCreationData object that contain all the data loaded from the json.
+
+The second line will use the Modding API to tell the game to register your card, with an internal name of "Stat_MyFirstCard" and that it doesn't require any achievements.
+
+Now you can go build your mods, and check in game that you card effectively exist
+
 
 
 ## Card Json Explanation
