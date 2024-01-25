@@ -2,7 +2,7 @@ In this page we'll explore on how to add modded soulcard into the game
 This require that you followed the [Create your first mod guide](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-your-first-mod)
 and have a visual project to be worked on.
 
-# Type of card
+# Types of card
 Most of the progression in a run is done by obtaining Soul-Card, there is 4 type of soul-card in the game:
 
 1. Stat Card
