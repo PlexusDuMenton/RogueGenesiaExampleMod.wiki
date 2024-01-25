@@ -67,8 +67,10 @@ you can click [here](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wi
 Now, go to your mod code, and inside the "OnRegisterModdedContent()" function
 
 Add these two line:
-`SoulCardCreationData soulCardCreationData = GetSoulCardCreationData("Card\\ExampleCard.json");`
-`CardAPI.AddCustomStatCard("Stat_CardExample", soulCardCreationData, true);`
+```CSharp
+SoulCardCreationData soulCardCreationData = GetSoulCardCreationData("Card\\ExampleCard.json");
+CardAPI.AddCustomStatCard("Stat_CardExample", soulCardCreationData, true);
+```
 
 
 
