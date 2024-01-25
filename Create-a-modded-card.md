@@ -78,7 +78,16 @@ Rarity of the card,
 
 List of supported rarity:
 
-"Curse", "Tainted", "Normal", "Uncommon", "Rare", "Epic", "Heroic", "Ascended", "Synergy", "Evolution"
+* "Curse"
+* "Tainted"
+* "Normal"
+* "Uncommon"
+* "Rare"
+* "Epic"
+* "Heroic"
+* "Ascended"
+* "Synergy"
+* "Evolution"
 
 ### Tags & WeaponTags
 Tags of the card, a card can have multiple tags.
@@ -88,46 +97,28 @@ A non-weapon card can not have weapon tags, and a weapon cannot have tags
 
 List of Tags:
 
-"Moon" - Related to Defence
-
-"Sun" - Related to experience and Purification
-
-"Fire" - Related to damage and attack speed
-
-"Wind" - Related to dodge and movement speed
-
-"Hunt" - Related to critical damage
-
-"Wild" - Related to Health and health regen
-
-"Void" - Related to Pick-range and Weapon range
-
-"Dark" - Related to corruption
-
-"Metal" - Related to projectiles and other misc thing
+* "Moon" - Related to Defence
+* "Sun" - Related to experience and Purification
+* "Fire" - Related to damage and attack speed
+* "Wind" - Related to dodge and movement speed
+* "Hunt" - Related to critical damage
+* "Wild" - Related to Health and health regen
+* "Void" - Related to Pick-range and Weapon range
+* "Dark" - Related to corruption
+* "Metal" - Related to projectiles and other misc thing
 
 List of WeaponTags:
-"Melee"
-
-"Distance"
-
-"Area"
-
-"Magic"
-
-"Physical"
-
-"MultipleProjectiles"
-
-"PiercingProjectiles"
-
-"ProjectileSpeed"
-
-"ProjectileLifetime"
-
-"ProjectileSize"
-
-"Critical"
+* "Melee"
+* "Distance"
+* "Area"
+* "Magic"
+* "Physical"
+* "MultipleProjectiles"
+* "PiercingProjectiles"
+* "ProjectileSpeed"
+* "ProjectileLifetime"
+* "ProjectileSize"
+* "Critical"
 
 ### MaxLevel
 Maximum level of a card, a card can still be over-leveled using shop-trick, corrupted core or a shrine event, so make sure your card won't break above it's maximum level
@@ -154,21 +145,21 @@ Stats card don't need description (as stats changement is automatically generate
 
 The game support these language:
 
-"en" - English
+* "en" - English
 
-"de" - German
+* "de" - German
 
-"fr" - French
+* "fr" - French
 
-"ko" - Korean
+* "ko" - Korean
 
-"zh-Hans" - Simplified Chinese
+* "zh-Hans" - Simplified Chinese
 
-"ja" - Japanese
+* "ja" - Japanese
 
-"tr" - Turkish
+* "tr" - Turkish
 
-"pt-BR" - Brazilian portuguese
+* "pt-BR" - Brazilian portuguese
 
 ### DisableInRogMode & DisableInSurvivorsMode
 
