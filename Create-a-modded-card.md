@@ -138,6 +138,8 @@ Will Increase the Max Health of the player by 10% (additive) per level of the ca
 },
 ```
 Will decrease the delay between attacks combo by 25% (or an increase of 33% to the player attack speed)
+It is also advice to always modify both "AttackDelay" and "AttackCoolDown" at the same time as one is responsible for delay between a weapon consecutive attack, and the second is delay between combo of consecutives attacks.
+
 
 
 ## Card Json Explanation
