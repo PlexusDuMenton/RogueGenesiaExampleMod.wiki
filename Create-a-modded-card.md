@@ -1,5 +1,6 @@
-In this page we'll explore on how to add custom 
-
+In this page we'll explore on how to add modded soulcard into the game
+This require that you followed the [Create your first mod guide](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-your-first-mod)
+and have a visual project to be worked on.
 
 # Type of card
 Most of the progression in a run is done by obtaining Soul-Card, there is 4 type of soul-card in the game:
@@ -62,6 +63,12 @@ Here is the Json of a card:
 ```
 you can click [here](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-a-modded-card#card-json-explanation) to check the explanation for each lines
 
+
+Now, go to your mod code, and inside the "OnRegisterModdedContent()" function
+
+Add these two line:
+`SoulCardCreationData soulCardCreationData = GetSoulCardCreationData("Card\\ExampleCard.json");`
+`CardAPI.AddCustomStatCard("Stat_CardExample", soulCardCreationData, true);`
 
 
 
