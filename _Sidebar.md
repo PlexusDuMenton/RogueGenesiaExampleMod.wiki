@@ -3,4 +3,5 @@
 2. [Adding Depency to use Game's functions](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Adding-Depency-to-use-Game's-functions)
 3. [Mod Creation](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Mod-Creation)
 4. [Building your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Building-your-mod)
-5. [Publishing your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Publishing-your-mod)
+5. [Create your first card](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Create-a-modded-card)
+6. [Publishing your mod](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/Publishing-your-mod)
