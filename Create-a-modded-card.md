@@ -5,18 +5,18 @@ and have a visual project to be worked on.
 # Types of card
 Most of the progression in a run is done by obtaining Soul-Card, there is 4 type of soul-card in the game:
 
-1. Stat Card
+### 1. Stat Card
 Stats card are card that simply modify one or multiple stats of the player without having other effect, 
 they are the simplest to make
 
-2. Custom Card
+### 2. Custom Card
 Custom card are card that can apply a variety of effect based on either trigger or custom conditions.
 Depending on the effect you aim for, they can be very difficult to implement into the game
 
-3. Weapon Modifiers
+### 3. Weapon Modifiers
 Weapon modifiers are similar to custom card, but their effect only apply to selected weapon (all weapon until 0.10 update)
 
-4. Weapons
+### 4. Weapons
 Weapons are a special case of Soul-Card that have both a soulcard component and a weapon component.
 
 
@@ -140,9 +140,16 @@ Will Increase the Max Health of the player by 10% (additive) per level of the ca
 Will decrease the delay between attacks combo by 25% (or an increase of 33% to the player attack speed)
 It is also advice to always modify both "AttackDelay" and "AttackCoolDown" at the same time as one is responsible for delay between a weapon consecutive attack, and the second is delay between combo of consecutives attacks.
 
+# Adding Custom Cards
+(Not done yet)
 
+# Adding Weapon Modifier
+(Not done yet)
 
-## Card Json Explanation
+# Adding Weapons
+(Not done yet)
+
+# Card Json Explanation
 We will go through each of these line:
 
 ### SpriteLocation
