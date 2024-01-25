@@ -68,8 +68,8 @@ Now, go to your mod code, and inside the "OnRegisterModdedContent()" function
 
 Add these two line:
 ```CSharp
-SoulCardCreationData soulCardCreationData = GetSoulCardCreationData("Card\\ExampleCard.json");
-CardAPI.AddCustomStatCard("Stat_CardExample", soulCardCreationData, true);
+SoulCardCreationData soulCardCreationData = GetSoulCardCreationData("Card\\MyCard.json");
+CardAPI.AddCustomStatCard("Stat_MyFirstCard", soulCardCreationData, true);
 ```
 
 
