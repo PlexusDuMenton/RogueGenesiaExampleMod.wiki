@@ -231,7 +231,7 @@ List of Stats:
 * HealthRegen
 * Defence
 * DamageMitigation
-* XPMultiplier
+* XPGain
 * PickUpDistance
 * AdditionalProjectile
 * ProjectilePiercing
@@ -252,9 +252,9 @@ List of Stats:
 * DashCoolDown
 * DashCharge
 * DashChargePerCoolDown
-* GoldMultiplier        - Warning: The name is gonna be changed to "Gold" for 0.10
-* SoulCoinMultiplier    - Warning: The name is gonna be changed to "SoulCoin" for 0.10
-* MasteryGainMultiplier - Warning: The name is gonna be changed to "MasteryGain" for 0.10
+* GoldGain
+* SoulCoinGain
+* MasteryGain
 * DefencePiercing
 * DefenceShredding
 * Corruption
