@@ -8,8 +8,8 @@ Challenges are made of a [ChallengeSO](https://plexusdumenton.github.io/RogueGen
 
 
 
-## 1. ChallengeSO (Challenge Scriptable Object)
-[ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) contain a list of variable that tell the game multiple information about the challenge (like it's worth of soul-coin, the rank it should be contained it, the gamemode it apply to...)
+## 1. [ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html)(Challenge Scriptable Object)
+They contain a list of variable that tell the game multiple information about the challenge (like it's worth of soul-coin, the rank it should be contained it, the gamemode it apply to...)
 
 
 
@@ -17,8 +17,7 @@ Challenges are made of a [ChallengeSO](https://plexusdumenton.github.io/RogueGen
 
 
 
-## 2. Basic Challenges
-Challenge Modifier
+## 2.[ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html)
 
 In addition, the [ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html) contain a List of CustomModifier referenced by name that allow more complexe modification of the run
 
