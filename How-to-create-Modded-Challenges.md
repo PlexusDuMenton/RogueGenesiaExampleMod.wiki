@@ -35,34 +35,45 @@ List of all artifacts banished from the challenges
 
 IntModifier:
 * ChallengeMaxAllowedWeapon
+
 `Maximum number of weapon allowed`
 `set at 0 to disable`
+
 * ChallengeMaxAllowedWeaponLevel 
+
 `Maximum weapon level allowed`
 `set at 0 to disable`
 
+
 BoolModifier:
+
 * EliteOnly
 
 `Make all normal stage become Elite-Stage`
+
 * NoShop
 
 `Prevent shops from appearing in stage selection`
+
 * NoCardPickup
 
 Disable Card pick-up from stage reward
+
 * NoEvolution
 
-Ban all evolutions
+`Ban all evolutions`
+
 * NoArtifact
 
-Prevent artifact from appearing in shop and rewards
+`Prevent artifact from appearing in shop and rewards`
+
 * RandomCardPick
 
-Remove 2 option from card selection
+`Remove 2 option from card selection`
+
 * HourGlass
 
-Enable effect from hourglass challenge
+`Enable effect from hourglass challenge`
 
 
 FloatModifier:
