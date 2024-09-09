@@ -43,46 +43,65 @@ set at 0 to disable
 
 BoolModifier:
 * EliteOnly
+
 Make all normal stage become Elite-Stage
 * NoShop
+
 Prevent shops from appearing in stage selection
 * NoCardPickup
+
 Disable Card pick-up from stage reward
 * NoEvolution
+
 Ban all evolutions
 * NoArtifact
+
 Prevent artifact from appearing in shop and rewards
 * RandomCardPick
+
 Remove 2 option from card selection
 * HourGlass
+
 Enable effect from hourglass challenge
 
 
 FloatModifier:
+
 * ExperienceMultiplier
+
 Multiplier to experience gain
 * GlobalStatsMultiplier
+
 Multiplier to MaxHealth, HealthRegen, KnockBack, Power, Defence, DefencePiercing, ProjectileSize, PickUpDistance, DamageMitigation and AttackCoolDown.
 * StartingCorruption
+
 Bonus corruption at the start of the game.
 * WeaponDropChance
+
 Multiplier to weapon dropchance
 * HealthOnKill
+
 Heal when killing an enemy (flat hp)
 * CorruptionGrowth
+
 How many corruption is added at the end of a stage
 * CorruptionGrowthBoss
+
 How many corruption is added at the end of a zone
 * MonsterAbilityChance
+
 Chance for normal monster to obtain a modifier (they are not displayed)
 Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
 * EliteAbilityChance
+
 Chance for elite monster to obtain additional modifier
 Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
 * ChampionAbilityChance
+
 Chance for champion (elite that are linked to a stage objective) monster to obtain additional modifier
 Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
 * BossAbilityChance
+
 Chance for elite boss to obtain a modifier
 Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
 
