@@ -80,41 +80,52 @@ Disable Card pick-up from stage reward
 
 * ExperienceMultiplier
 
-Multiplier to experience gain
+`Multiplier to experience gain`
+
 * GlobalStatsMultiplier
 
-Multiplier to MaxHealth, HealthRegen, KnockBack, Power, Defence, DefencePiercing, ProjectileSize, PickUpDistance, DamageMitigation and AttackCoolDown.
+`Multiplier to MaxHealth, HealthRegen, KnockBack, Power, Defence, DefencePiercing, ProjectileSize, PickUpDistance, DamageMitigation and AttackCoolDown.`
+
 * StartingCorruption
 
-Bonus corruption at the start of the game.
+`Bonus corruption at the start of the game.`
+
 * WeaponDropChance
 
-Multiplier to weapon dropchance
+`Multiplier to weapon dropchance`
+
 * HealthOnKill
 
-Heal when killing an enemy (flat hp)
+`Heal when killing an enemy (flat hp)`
+
 * CorruptionGrowth
 
-How many corruption is added at the end of a stage
+`How many corruption is added at the end of a stage`
+
 * CorruptionGrowthBoss
 
-How many corruption is added at the end of a zone
+`How many corruption is added at the end of a zone`
+
 * MonsterAbilityChance
 
-Chance for normal monster to obtain a modifier (they are not displayed)
-Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+`Chance for normal monster to obtain a modifier (they are not displayed)`
+`Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it`
+
 * EliteAbilityChance
 
-Chance for elite monster to obtain additional modifier
-Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+`Chance for elite monster to obtain additional modifier`
+`Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it`
+
 * ChampionAbilityChance
 
-Chance for champion (elite that are linked to a stage objective) monster to obtain additional modifier
-Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+`Chance for champion (elite that are linked to a stage objective) monster to obtain additional modifier`
+`Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it`
+
 * BossAbilityChance
 
-Chance for elite boss to obtain a modifier
-Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+`Chance for elite boss to obtain a modifier`
+`Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it`
+
 
 In addition, the [ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html) contain a List of CustomModifier referenced by name that allow more complexe modification of the run
 
