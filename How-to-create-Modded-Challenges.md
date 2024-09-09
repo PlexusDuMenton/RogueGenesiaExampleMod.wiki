@@ -33,7 +33,7 @@ List of all artifacts banished from the challenges
 * BonusArtifacts
 * List of starting artifacts.
 
-IntModifier:
+### Int Modifiers
 * ChallengeMaxAllowedWeapon
 
 `Maximum number of weapon allowed`
@@ -45,7 +45,7 @@ IntModifier:
 `set at 0 to disable`
 
 
-BoolModifier:
+### Bool Modifiers
 
 * EliteOnly
 
@@ -76,7 +76,7 @@ Disable Card pick-up from stage reward
 `Enable effect from hourglass challenge`
 
 
-FloatModifier:
+### Float Modifiers
 
 * ExperienceMultiplier
 
