@@ -17,10 +17,78 @@ They contain a list of variable that tell the game multiple information about th
 [ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) also contain a [ChallengeModifier](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/How-to-create-Modded-Challenges#2challengemodifier) class that contain a number of generic modifier to edit the game.
 
 
-
 ## 2.[ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html)
 
+This contain the information that tell the game how to modify the run.
+
+Here is the list of all the generic modifiers that is supported by the game:
+
+* StatsModifier
+Used to modify the stats of the player
+Only support simple modification similar to a Stats Card.
+
+
+* BannishedArtifacts
+List of all artifacts banished from the challenges
+* BonusArtifacts
+* List of starting artifacts.
+
+IntModifier:
+* ChallengeMaxAllowedWeapon
+Maximum number of weapon allowed
+set at 0 to disable
+* ChallengeMaxAllowedWeaponLevel 
+Maximum weapon level allowed
+set at 0 to disable
+
+BoolModifier:
+* EliteOnly
+Make all normal stage become Elite-Stage
+* NoShop
+Prevent shops from appearing in stage selection
+* NoCardPickup
+Disable Card pick-up from stage reward
+* NoEvolution
+Ban all evolutions
+* NoArtifact
+Prevent artifact from appearing in shop and rewards
+* RandomCardPick
+Remove 2 option from card selection
+* HourGlass
+Enable effect from hourglass challenge
+
+
+FloatModifier:
+* ExperienceMultiplier
+Multiplier to experience gain
+* GlobalStatsMultiplier
+Multiplier to MaxHealth, HealthRegen, KnockBack, Power, Defence, DefencePiercing, ProjectileSize, PickUpDistance, DamageMitigation and AttackCoolDown.
+* StartingCorruption
+Bonus corruption at the start of the game.
+* WeaponDropChance
+Multiplier to weapon dropchance
+* HealthOnKill
+Heal when killing an enemy (flat hp)
+* CorruptionGrowth
+How many corruption is added at the end of a stage
+* CorruptionGrowthBoss
+How many corruption is added at the end of a zone
+* MonsterAbilityChance
+Chance for normal monster to obtain a modifier (they are not displayed)
+Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+* EliteAbilityChance
+Chance for elite monster to obtain additional modifier
+Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+* ChampionAbilityChance
+Chance for champion (elite that are linked to a stage objective) monster to obtain additional modifier
+Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+* BossAbilityChance
+Chance for elite boss to obtain a modifier
+Value over 1 allow chance for 2 modifier (and an additional one everytime you increase it
+
 In addition, the [ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html) contain a List of CustomModifier referenced by name that allow more complexe modification of the run
+
+
 
 
 ## 3. [CustomChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_custom_challenge_modifier.html)
