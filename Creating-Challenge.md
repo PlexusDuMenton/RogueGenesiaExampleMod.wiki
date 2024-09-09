@@ -5,8 +5,17 @@
 
 Challenges are modifications that apply certain modifiers to your run.
 Challenges are made of a [ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) that contain every information about the challenge so the game know how to modify the run.
-[ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) contain a list of Default Modifier that are handled by the game to allow easy tweaking.
-[ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) can also reference one of Multiple Custom Modifier
+
+
+
+# 1. ChallengeSO (Challenge Scriptable Object)
+[ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) contain a list of variable that tell the game multiple information about the challenge (like it's worth of soul-coin, the rank it should be contained it, the gamemode it apply to...)
+
+
+
+[ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) also contain a [ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html) class that contain a number of generic modifier to edit the game.
+
+In addition, the [ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) contain a List of CustomModifier that allow more complexe modification of the run
 
 
 
