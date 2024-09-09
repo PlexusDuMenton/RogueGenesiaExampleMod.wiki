@@ -25,9 +25,6 @@ In addition, the [ChallengeModifier](https://plexusdumenton.github.io/RogueGenes
 
 ## 3. Custom Challenges
 
-Custom challenge use Custom modifier to apply more complexe modification to the run.
-You first need to create end register your custom challenge modifier.
-
 
 
 # 2. Create Basic Challenge
