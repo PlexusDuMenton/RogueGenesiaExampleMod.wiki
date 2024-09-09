@@ -35,19 +35,19 @@ List of all artifacts banished from the challenges
 
 IntModifier:
 * ChallengeMaxAllowedWeapon
-Maximum number of weapon allowed
-set at 0 to disable
+`Maximum number of weapon allowed`
+`set at 0 to disable`
 * ChallengeMaxAllowedWeaponLevel 
-Maximum weapon level allowed
-set at 0 to disable
+`Maximum weapon level allowed`
+`set at 0 to disable`
 
 BoolModifier:
 * EliteOnly
 
-Make all normal stage become Elite-Stage
+`Make all normal stage become Elite-Stage`
 * NoShop
 
-Prevent shops from appearing in stage selection
+`Prevent shops from appearing in stage selection`
 * NoCardPickup
 
 Disable Card pick-up from stage reward
