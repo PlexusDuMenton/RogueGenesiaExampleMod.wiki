@@ -25,7 +25,7 @@ In addition, the [ChallengeModifier](https://plexusdumenton.github.io/RogueGenes
 
 ## 3. Custom Challenges
 
-
+[CustomChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_custom_challenge_modifier.html)
 
 # 2. Create Basic Challenge
 
