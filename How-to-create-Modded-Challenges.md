@@ -1,5 +1,6 @@
 ## This page is WIP
 
+You can view the Modding API about challenge [here](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_mod_genesia_1_1_challenge_a_p_i.html)
 
 # 1. Challenges
 
@@ -13,7 +14,7 @@ They contain a list of variable that tell the game multiple information about th
 
 
 
-[ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) also contain a [ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html) class that contain a number of generic modifier to edit the game.
+[ChallengeSO](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_s_o.html) also contain a [ChallengeModifier](https://github.com/PlexusDuMenton/RogueGenesiaExampleMod/wiki/How-to-create-Modded-Challenges#2challengemodifier) class that contain a number of generic modifier to edit the game.
 
 
 
@@ -22,9 +23,11 @@ They contain a list of variable that tell the game multiple information about th
 In addition, the [ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html) contain a List of CustomModifier referenced by name that allow more complexe modification of the run
 
 
-## 3. Custom Challenges
+## 3. [CustomChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_custom_challenge_modifier.html)
 
-[CustomChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_custom_challenge_modifier.html)
+
+
+
 
 # 2. Create Basic Challenge
 
