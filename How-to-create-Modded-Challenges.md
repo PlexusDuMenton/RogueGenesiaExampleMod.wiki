@@ -148,7 +148,6 @@ Called when the run is ended (either game-over or game-win)
 * public [CustomChallengeDescription](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_custom_challenge_description.html) GetModifierDescription();
 This one return an instance of "CustomChallengeDescription" that contain differente information used for the description of the challenge modifier
 
-
 # 2. Create Basic Challenge
 
 
