@@ -129,13 +129,24 @@ Disable Card pick-up from stage reward
 
 In addition, the [ChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_challenge_modifier.html) contain a List of CustomModifier referenced by name that allow more complexe modification of the run
 
-
-
-
 ## 3. [CustomChallengeModifier](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_custom_challenge_modifier.html)
 
+To create a custom challenge modifier, you want to create a new class that is a child of CustomChallengeModifier class.
+
+This class possess a few function that you can override to link into the game:
+
+* public void OnStartRun();
+Called when the run is started.
+* public void OnLoadRun();
+Called when the run is loaded.
+* public void OnQuitRun();
+Called when player quit&save the run
+* public void OnEndRun();
+Called when the run is ended (either game-over or game-win)
 
 
+* public [CustomChallengeDescription](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_data_1_1_custom_challenge_description.html) GetModifierDescription();
+This one return an instance of "CustomChallengeDescription" that contain differente information used for the description of the challenge modifier
 
 
 # 2. Create Basic Challenge
