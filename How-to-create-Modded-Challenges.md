@@ -150,7 +150,7 @@ This one return an instance of "CustomChallengeDescription" that contain differe
 
 # 2. Create Basic Challenge
 
-To create a basic challenge you first have to create a new ChallengeModifier class like this:
+To create a basic challenge you first have to create a new ChallengeModifier class like this during the Content Registering Step:
 ```Csharp
 ChallengeModifier challengeModifier = new ChallengeModifier();
 ```
@@ -274,3 +274,12 @@ private void OnStageStart(LevelObject stage)
 ```
 
 You can find the list of all event and their description in the [API page about event](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_game_manager_1_1_game_event_manager.html#a214085902a1504fb8b00be586b3e3978)
+
+Then you have to register the custom modifier to the game like this during the Content Registering Step:
+
+```Csharp
+ChallengeAPI.RegisterCustomChallengeModifier("InternalNameOfTheModifier", typeof(ExampleModdedChallengeModifier).GetConstructor(Type.EmptyTypes));
+```
+
+
+
