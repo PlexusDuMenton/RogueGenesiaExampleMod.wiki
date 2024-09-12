@@ -210,3 +210,44 @@ moddedChallenge.LevelIncreaseType = ChallengeSO.ChallengeLevelingType.StatAndRan
 
 # 3. Create Complexe Challenge
 
+First you need to create the Custom Challenge Modifier and it's description.
+For that you need to create a class child of CustomChallengeDescription and another one child of CustomChallengeModifier
+
+```Csharp
+
+public class ExampleModdedChallengeDescription : CustomChallengeDescription
+{
+    public override string GetLine()
+    {
+        return "This is a custom challenge modifier description"
+    }
+}
+
+
+public class ExampleModdedChallengeModifier : CustomChallengeModifier
+{
+    public override CustomChallengeDescription GetModifierDescription()
+    {
+        //Make sure that your return a new instance of the class your created.
+        return new ExampleModdedChallengeDescription();
+    }
+
+    public override void OnEndRun()
+    {
+
+    }
+    public override void OnQuitRun()
+    {
+
+    }
+    public override void OnLoadRun()
+    {
+
+    }
+    public override void OnStartRun()
+    {
+
+    }
+```
+
+
