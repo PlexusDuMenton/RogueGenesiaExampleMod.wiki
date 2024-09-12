@@ -188,10 +188,24 @@ There is 2 Variation of the function to register a new challenge, either `AddCus
 > _If you are registering multiple challenges, I advice on using `AddCustomChallengeWithoutRefresh()` and then calling "GameData.RefreshDifficultyAndChallenges();" at the end of your challenge registering so they can properly appear in game._
 > _(this part is bound to be improved in the future)_
 
+```Csharp
+//First is the Internal name, if multiple challenge use the same internal name, it'll cause conflict and the mod won't be loaded.
+//Second is which GameModeID it is linked to (0 for Rog's Mode, 1 for Survivors mode, This also support modded gamemode id)
+//Third is the Difficulty tier of the challenge (as int, but it easier if you cast EDifficulty to an int)
+//Fourth is the Soul-coin multiplier of the challenge, which also affect the increased equipment quality.
+//Fifth is the challenge modifier that we create earlier
+//Last is wether the challenge is an Hardmode challenge or not
+var moddedChallenge = ChallengeAPI.AddCustomChallengeWithoutRefresh("ExampleModdedChallenge", 0, (int)EDifficulty.D, 2, challengeModifier, false, localizedName);
+```
 
+Then we can change some detail to the moddedChallenge we have created like this:
 
-
-
+```Csharp
+moddedChallenge.AllowStacking = true;
+moddedChallenge.CanLevelUp = true;
+moddedChallenge.HardMode = false;
+moddedChallenge.LevelIncreaseType = ChallengeSO.ChallengeLevelingType.StatAndRankIncrease;
+```
 
 
 # 3. Create Complexe Challenge
