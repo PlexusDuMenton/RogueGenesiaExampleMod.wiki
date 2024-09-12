@@ -250,4 +250,27 @@ public class ExampleModdedChallengeModifier : CustomChallengeModifier
     }
 ```
 
+Inside each of the 4 functions, you can make function that listen to various events in the game.
+For example, you can listen to `OnStageStart` or `OnFightUpdate` events like this example:
 
+```Csharp
+
+void OnStartOrLoadRun()
+{
+    GameEventManager.OnStageStart.AddListener(OnStageStart);
+    GameEventManager.OnFightUpdate.AddListener(OnFightUpdate);
+}
+
+private void OnFightUpdate()
+{
+    //Called every frame during a fight
+}
+
+private void OnStageStart(LevelObject stage)
+{
+    //Called when the stage start
+}
+
+```
+
+You can find the list of all event and their description in the [API page about event](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_game_manager_1_1_game_event_manager.html)
