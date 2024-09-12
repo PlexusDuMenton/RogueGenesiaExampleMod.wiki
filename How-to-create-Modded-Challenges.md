@@ -184,9 +184,10 @@ var localizedName = new List<LocalizationData>
 
 We then Create the challenge and send it into the game.
 There is 2 Variation of the function to register a new challenge, either `AddCustomChallenge()` and `AddCustomChallengeWithoutRefresh()`.
-_`AddCustomChallenge()` does the same as `AddCustomChallengeWithoutRefresh()` but it also refresh the list of difficulty and challenge so they are properly linked to the correct Difficulty._
-_If you are registering multiple challenges, I advice on using `AddCustomChallengeWithoutRefresh()` and then calling "GameData.RefreshDifficultyAndChallenges();" at the end of your challenge registering so they can properly appear in game._
-_(this part is bound to be improved in the future)_
+> _`AddCustomChallenge()` does the same as `AddCustomChallengeWithoutRefresh()` but it also refresh the list of difficulty and challenge so they are properly linked to the correct Difficulty._
+> _If you are registering multiple challenges, I advice on using `AddCustomChallengeWithoutRefresh()` and then calling "GameData.RefreshDifficultyAndChallenges();" at the end of your challenge registering so they can properly appear in game._
+> _(this part is bound to be improved in the future)_
+
 
 
 
