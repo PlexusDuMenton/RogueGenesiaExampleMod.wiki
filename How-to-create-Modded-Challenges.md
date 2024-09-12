@@ -150,6 +150,27 @@ This one return an instance of "CustomChallengeDescription" that contain differe
 
 # 2. Create Basic Challenge
 
+To create a basic challenge you first have to create a new ChallengeModifier class like this:
+`ChallengeModifier challengeModifier = new ChallengeModifier();`
+
+You can then modify this instance's variable as much as your need
+If you want to create stats modifier that is applied, you can do so:
+
+`
+// Make sure the StatsModifier class is not null:
+challengeModifier.StatsModifier = new StatsModifier();
+
+//Then you can add any new StatModifier to the ModifiersList of StatsModifier like this:
+challengeModifier.StatsModifier.ModifiersList.Add(
+    new StatModifier
+    {
+        Key = "HealthRegen",
+        Value = new SingularModifier() { Value = 0.05f, ModifierType = ModifierType.Multiplier }
+    }
+);
+`
+
+
 
 
 
