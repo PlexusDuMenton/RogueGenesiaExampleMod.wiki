@@ -273,4 +273,4 @@ private void OnStageStart(LevelObject stage)
 
 ```
 
-You can find the list of all event and their description in the [API page about event](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_game_manager_1_1_game_event_manager.html)
+You can find the list of all event and their description in the [API page about event](https://plexusdumenton.github.io/RogueGenesiaModAPI/class_rogue_genesia_1_1_game_manager_1_1_game_event_manager.html#a214085902a1504fb8b00be586b3e3978)
