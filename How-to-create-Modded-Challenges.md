@@ -281,5 +281,27 @@ Then you have to register the custom modifier to the game like this during the C
 ChallengeAPI.RegisterCustomChallengeModifier("InternalNameOfTheModifier", typeof(ExampleModdedChallengeModifier).GetConstructor(Type.EmptyTypes));
 ```
 
+And during you create the ChallengeModifier like in the previous section, and remember to add the modifier to the list of customchallenge list like this:
 
+```Csharp
+ChallengeModifier challengeModifier = new ChallengeModifier();
+
+//We add the internal name to the List of CustomChallengeModifier, You can add multiple custom challenge if you want
+challengeModifier.CustomChallengeModifiersList.Add("InternalNameOfTheModifier");
+
+challengeModifier.GlobalStatsMultiplier = 0.75f;
+
+var localizedName = new List<LocalizationData>
+    {
+        new LocalizationData { Key = "en", Value = "Custom Modded Challenge" }
+    };
+
+// we use the "AddCustomChallengeWithoutRefresh()" instead of "AddCustomChallenge()" function as it greatly reduce the CPU usage 
+var CustomModdedChallenge = ChallengeAPI.AddCustomChallengeWithoutRefresh("ExampleModdedCustomChallenge", 0, (int)EDifficulty.D, 2, challengeModifier, false, localizedName);
+
+CustomModdedChallenge.AllowStacking = true;
+CustomModdedChallenge.CanLevelUp = true;
+CustomModdedChallenge.HardMode = false;
+CustomModdedChallenge.LevelIncreaseType = ChallengeSO.ChallengeLevelingType.StatAndRankIncrease;
+```
 
